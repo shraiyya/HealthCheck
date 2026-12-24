@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [kritikaparmar-programmer/HealthCheck](https://github.com/kritikaparmar-programmer/HealthCheck). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Health Check ✔
 
 <p align="center">
